@@ -1,0 +1,96 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\Downloads\\DWBI\\CubeProject_IT23577374\\CubeProject_IT23577374\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0E5E204C-05BD-43A6-B47F-B62F3180CA56}|CubeProject_IT23577374\\CubeProject_IT23577374.dwproj|C:\\Users\\DELL\\Downloads\\DWBI\\CubeProject_IT23577374\\CubeProject_IT23577374\\CubeProject_IT23577374\\Superstore_DW_Cube.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{0E5E204C-05BD-43A6-B47F-B62F3180CA56}|CubeProject_IT23577374\\CubeProject_IT23577374.dwproj|solutionrelative:CubeProject_IT23577374\\Superstore_DW_Cube.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E5E204C-05BD-43A6-B47F-B62F3180CA56}|CubeProject_IT23577374\\CubeProject_IT23577374.dwproj|C:\\Users\\DELL\\Downloads\\DWBI\\CubeProject_IT23577374\\CubeProject_IT23577374\\CubeProject_IT23577374\\Dim Product.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{0E5E204C-05BD-43A6-B47F-B62F3180CA56}|CubeProject_IT23577374\\CubeProject_IT23577374.dwproj|solutionrelative:CubeProject_IT23577374\\Dim Product.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E5E204C-05BD-43A6-B47F-B62F3180CA56}|CubeProject_IT23577374\\CubeProject_IT23577374.dwproj|C:\\Users\\DELL\\Downloads\\DWBI\\CubeProject_IT23577374\\CubeProject_IT23577374\\CubeProject_IT23577374\\Dim Customer.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{0E5E204C-05BD-43A6-B47F-B62F3180CA56}|CubeProject_IT23577374\\CubeProject_IT23577374.dwproj|solutionrelative:CubeProject_IT23577374\\Dim Customer.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E5E204C-05BD-43A6-B47F-B62F3180CA56}|CubeProject_IT23577374\\CubeProject_IT23577374.dwproj|C:\\Users\\DELL\\Downloads\\DWBI\\CubeProject_IT23577374\\CubeProject_IT23577374\\CubeProject_IT23577374\\Superstore DW.dsv||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{0E5E204C-05BD-43A6-B47F-B62F3180CA56}|CubeProject_IT23577374\\CubeProject_IT23577374.dwproj|solutionrelative:CubeProject_IT23577374\\Superstore DW.dsv||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{7cc9e714-2774-4fc6-8631-a07eee703286}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Superstore DW.dsv [Design]",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\DWBI\\CubeProject_IT23577374\\CubeProject_IT23577374\\CubeProject_IT23577374\\Superstore DW.dsv",
+              "RelativeDocumentMoniker": "CubeProject_IT23577374\\Superstore DW.dsv",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\DWBI\\CubeProject_IT23577374\\CubeProject_IT23577374\\CubeProject_IT23577374\\Superstore DW.dsv [Design]",
+              "RelativeToolTip": "CubeProject_IT23577374\\Superstore DW.dsv [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAHRSURBVDhPlZO9a1NhFMZ/5/U2hTSQGj9iFLE00ZaCUj8GM3QQB5diBsFSOhSkf4CDOPsXOOgmXeogXRxcRCiKiyAoaFykVCmtTZUSB3OTttzce4/De73kJq3iAwfer/PwnHOeV3LzISgTGF4AafaBAOW8fCgfY8YL\u002Bby8CYsV1MS3/4ACmRTnA3joBRRHjsP0M8QS/AeMcLXf4ZEfUCwVQHLzIcAE8vcSAE5m4GC/VdPyePy\u002Bxty\u002BCgK1D41AqDbWm/CxDtU6fG1QyA3g9BAo4Bi4cgJun4M74zA3BsUsqFpCIyAS7bsJ\u002BgzMjsDFI/ByAxZXYM2FW6PCpaNWSScSBIHC5TxkU/DgE3xrwm4Az9dgYVm5PiRkox78QYLAAOOH4VUNtn2YKsHTa8JUCb78gq0d5XQ2qSJBIAIpA822XacdGMvB5CmJz9NOZ8YeJWztwJlB26DqT7j3Trn7VgmjMW62kr5LKgBe16CcFy5ETbxfBdeDm0Wo78Kqa6cQ53QbKVQ4ewhuDAsNT3HbUEhbZU9WwG3HCpbUp9JDALZJmT47\u002BwEHvm/Dugth8tssqU\u002BlxwdE7mv51nVvfsBqw45urz9nCbrMQfT4gNjorDlGlPMbrnyfTe44Yy0AAAAASUVORK5CYII=",
+              "WhenOpened": "2026-04-01T20:43:51.36Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dim Product.dim [Design]",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\DWBI\\CubeProject_IT23577374\\CubeProject_IT23577374\\CubeProject_IT23577374\\Dim Product.dim",
+              "RelativeDocumentMoniker": "CubeProject_IT23577374\\Dim Product.dim",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\DWBI\\CubeProject_IT23577374\\CubeProject_IT23577374\\CubeProject_IT23577374\\Dim Product.dim [Design]",
+              "RelativeToolTip": "CubeProject_IT23577374\\Dim Product.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-01T16:24:11.63Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dim Customer.dim [Design]",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\DWBI\\CubeProject_IT23577374\\CubeProject_IT23577374\\CubeProject_IT23577374\\Dim Customer.dim",
+              "RelativeDocumentMoniker": "CubeProject_IT23577374\\Dim Customer.dim",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\DWBI\\CubeProject_IT23577374\\CubeProject_IT23577374\\CubeProject_IT23577374\\Dim Customer.dim [Design]",
+              "RelativeToolTip": "CubeProject_IT23577374\\Dim Customer.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-01T17:02:46.943Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Superstore_DW_Cube.cube [Design]",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\DWBI\\CubeProject_IT23577374\\CubeProject_IT23577374\\CubeProject_IT23577374\\Superstore_DW_Cube.cube",
+              "RelativeDocumentMoniker": "CubeProject_IT23577374\\Superstore_DW_Cube.cube",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\DWBI\\CubeProject_IT23577374\\CubeProject_IT23577374\\CubeProject_IT23577374\\Superstore_DW_Cube.cube [Design]",
+              "RelativeToolTip": "CubeProject_IT23577374\\Superstore_DW_Cube.cube [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-04-01T12:43:11.966Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

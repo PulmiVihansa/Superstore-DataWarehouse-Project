@@ -1,0 +1,68 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\Downloads\\DWBI\\SuperstoreETL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D651BEDE-C82C-4383-93A5-4C38803B45AF}|SuperstoreETL\\SuperstoreETL.dtproj|C:\\Users\\DELL\\Downloads\\DWBI\\SuperstoreETL\\SuperstoreETL\\Superstore_Load_Staging.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{D651BEDE-C82C-4383-93A5-4C38803B45AF}|SuperstoreETL\\SuperstoreETL.dtproj|solutionrelative:SuperstoreETL\\Superstore_Load_Staging.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D651BEDE-C82C-4383-93A5-4C38803B45AF}|SuperstoreETL\\SuperstoreETL.dtproj|C:\\Users\\DELL\\Downloads\\DWBI\\SuperstoreETL\\SuperstoreETL\\UpdateFactSales.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{D651BEDE-C82C-4383-93A5-4C38803B45AF}|SuperstoreETL\\SuperstoreETL.dtproj|solutionrelative:SuperstoreETL\\UpdateFactSales.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D651BEDE-C82C-4383-93A5-4C38803B45AF}|SuperstoreETL\\SuperstoreETL.dtproj|C:\\Users\\DELL\\Downloads\\DWBI\\SuperstoreETL\\SuperstoreETL\\Superstore_DW.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design",
+      "RelativeMoniker": "D:0:0:{D651BEDE-C82C-4383-93A5-4C38803B45AF}|SuperstoreETL\\SuperstoreETL.dtproj|solutionrelative:SuperstoreETL\\Superstore_DW.dtsx||{CC84AFBD-DA02-46F4-8623-9F07E5569EDB}|Design"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Superstore_DW.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\DWBI\\SuperstoreETL\\SuperstoreETL\\SuperStore_DW.dtsx",
+              "RelativeDocumentMoniker": "SuperstoreETL\\SuperStore_DW.dtsx",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\DWBI\\SuperstoreETL\\SuperstoreETL\\SuperStore_DW.dtsx [Design]",
+              "RelativeToolTip": "SuperstoreETL\\SuperStore_DW.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFkSURBVDhPjVO/S8NAGH2RtvSPaPeSwUVchS6CexYRJCBYUJC6SEFBBIXiIigKEYRSCC4unQTXDsVipkpbUJHSRTQ2/oimNCTnkOTMXdrqg4Pv\u002B\u002B69ly933wkAoFaqBGPQezdx9/CYO9xZOWU2CPF0aqVKXMcZuY7Kl2R6bomsbZ8sMwYAJvjCKOxtraNW1xTe5N8Gm7sHAIBaXVPC9Vg4KZSaNC7KIs0/jQQW5yUAQPn8gnIwrAM7nYGdzjB5cnIGqwuzDC9AxCDebSPebUdyc8DQWPx1Cx\u002BWQzrG722EtZEOeJgDwOgDukUQSyT5bdagUGrSBU6sW4A7ZNwiHQSHGBa/fANvFuDafZ4eNQgOLSx\u002B/gK06xa6dgpZKY\u002BNswbBlELAz0FRFumXjT7Bq\u002BXFpu31XpRFdJ5M3N73sO9rqMGxehWEI5Ci4puWTqsx\u002BK\u002BNnzAeWSlPxWEDgWGNg//PDLSc8AOMxO8cPcnGpQAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-03-24T14:43:10.501Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UpdateFactSales.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\DWBI\\SuperstoreETL\\SuperstoreETL\\UpdateFactSales.dtsx",
+              "RelativeDocumentMoniker": "SuperstoreETL\\UpdateFactSales.dtsx",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\DWBI\\SuperstoreETL\\SuperstoreETL\\UpdateFactSales.dtsx [Design]",
+              "RelativeToolTip": "SuperstoreETL\\UpdateFactSales.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFkSURBVDhPjVO/S8NAGH2RtvSPaPeSwUVchS6CexYRJCBYUJC6SEFBBIXiIigKEYRSCC4unQTXDsVipkpbUJHSRTQ2/oimNCTnkOTMXdrqg4Pv\u002B\u002B69ly933wkAoFaqBGPQezdx9/CYO9xZOWU2CPF0aqVKXMcZuY7Kl2R6bomsbZ8sMwYAJvjCKOxtraNW1xTe5N8Gm7sHAIBaXVPC9Vg4KZSaNC7KIs0/jQQW5yUAQPn8gnIwrAM7nYGdzjB5cnIGqwuzDC9AxCDebSPebUdyc8DQWPx1Cx\u002BWQzrG722EtZEOeJgDwOgDukUQSyT5bdagUGrSBU6sW4A7ZNwiHQSHGBa/fANvFuDafZ4eNQgOLSx\u002B/gK06xa6dgpZKY\u002BNswbBlELAz0FRFumXjT7Bq\u002BXFpu31XpRFdJ5M3N73sO9rqMGxehWEI5Ci4puWTqsx\u002BK\u002BNnzAeWSlPxWEDgWGNg//PDLSc8AOMxO8cPcnGpQAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-03-25T08:08:32.086Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Superstore_Load_Staging.dtsx [Design]",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\DWBI\\SuperstoreETL\\SuperstoreETL\\Superstore_Load_Staging.dtsx",
+              "RelativeDocumentMoniker": "SuperstoreETL\\Superstore_Load_Staging.dtsx",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\DWBI\\SuperstoreETL\\SuperstoreETL\\Superstore_Load_Staging.dtsx [Design]",
+              "RelativeToolTip": "SuperstoreETL\\Superstore_Load_Staging.dtsx [Design]",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAFkSURBVDhPjVO/S8NAGH2RtvSPaPeSwUVchS6CexYRJCBYUJC6SEFBBIXiIigKEYRSCC4unQTXDsVipkpbUJHSRTQ2/oimNCTnkOTMXdrqg4Pv\u002B\u002B69ly933wkAoFaqBGPQezdx9/CYO9xZOWU2CPF0aqVKXMcZuY7Kl2R6bomsbZ8sMwYAJvjCKOxtraNW1xTe5N8Gm7sHAIBaXVPC9Vg4KZSaNC7KIs0/jQQW5yUAQPn8gnIwrAM7nYGdzjB5cnIGqwuzDC9AxCDebSPebUdyc8DQWPx1Cx\u002BWQzrG722EtZEOeJgDwOgDukUQSyT5bdagUGrSBU6sW4A7ZNwiHQSHGBa/fANvFuDafZ4eNQgOLSx\u002B/gK06xa6dgpZKY\u002BNswbBlELAz0FRFumXjT7Bq\u002BXFpu31XpRFdJ5M3N73sO9rqMGxehWEI5Ci4puWTqsx\u002BK\u002BNnzAeWSlPxWEDgWGNg//PDLSc8AOMxO8cPcnGpQAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-03-24T06:39:07.564Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
